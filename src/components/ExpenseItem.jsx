@@ -10,7 +10,17 @@ function ExpenseItem({ expense, onDelete }) {
       <div>
         <strong>₦{expense.amount.toLocaleString()}</strong>
 
-        <button onClick={() => onDelete(expense.id)}>
+        <button
+          onClick={() => {
+            const confirmDelete = window.confirm(
+              "Are you sure you want to delete this expense?"
+            );
+
+            if (confirmDelete) {
+              onDelete(expense.id);
+            }
+          }}
+        >
           Delete
         </button>
       </div>
