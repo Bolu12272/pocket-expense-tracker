@@ -1,7 +1,13 @@
 
 # 💰 Pocket Expense Tracker
 
-A simple and responsive expense tracking application built with React. It helps users record daily expenses, organise spending by category, and monitor their total expenses.
+A simple and responsive expense tracking application built with React. It helps users record daily expenses, organise spending by category, and monitor their total expenses.## Live Demo
+
+Try the application here:
+
+https://pocket-expense-tracker-c46d.netlify.app/
+
+
 
 ## Features
 
