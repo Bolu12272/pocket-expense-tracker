@@ -54,3 +54,11 @@ Bolu
 ### Expenses Overview
 
 ![Expenses Overview](screenshots/expenses-overview.png)
+
+### Filtered Expenses
+
+![Filtered Expenses](screenshots/filtered-expenses.png)
+
+### Mobile View
+
+![Mobile View](screenshots/mobile-view.png)
