@@ -31,18 +31,22 @@ function ExpenseForm({ onAdd }) {
   return (
     <form onSubmit={handleSubmit}>
       <input
-        type="text"
-        placeholder="What did you buy?"
-        value={title}
-        onChange={(e) => setTitle(e.target.value)}
-      />
+  type="text"
+  placeholder="What did you buy?"
+  required
+  value={title}
+  onChange={(e) => setTitle(e.target.value)}
+/>
 
       <input
-        type="number"
-        placeholder="Amount (₦)"
-        value={amount}
-        onChange={(e) => setAmount(e.target.value)}
-      />
+  type="number"
+  placeholder="Amount (₦)"
+  min="0.01"
+  step="0.01"
+  required
+  value={amount}
+  onChange={(e) => setAmount(e.target.value)}
+/>
 
       <select
         value={category}
