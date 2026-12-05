@@ -1,16 +1,56 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 💰 Pocket Expense Tracker
 
-Currently, two official plugins are available:
+A simple and responsive expense tracking application built with React. It helps users record daily expenses, organise spending by category, and monitor their total expenses.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add expenses with a title, amount, and category.
+- View total expenses and number of recorded expenses.
+- Filter expenses by category.
+- Delete individual expenses.
+- Save expenses using browser localStorage.
+- Display an empty state when no expenses are available.
+- Responsive layout for mobile and desktop screens.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Browser localStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+To run this project on your computer:
+
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## How It Works
+
+Users can enter an expense title, amount, and category. The application calculates the total expenses, allows category filtering, and saves records in the browser so they remain available after refreshing the page.
+
+## Author
+
+Bolu
+## Screenshots
+
+### Expenses Overview
+
+![Expenses Overview](screenshots/expenses-overview.png)
